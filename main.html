@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="container">
+    <h1>Notes</h1>
+
+    <div class="form-container">
+        <form id="note-form">
+            <input type="text" id="note-input" placeholder="Write a note..." required>
+            <button type="submit">Add</button>
+        </form>
+    </div>
+
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search notes...">
+    </div>
+
+    <div class="notes-container">
+        <ul id="notes-list"></ul>
+    </div>
+</main>
+<script src="index.js" defer></script>
+</body>
+</html>
